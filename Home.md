@@ -13,6 +13,11 @@
 1. git clone
 1. git rebase
 1. git squash commit
+1. git branches
+   * master branch
+   * feature branch
+   * bugfix branch
+1. git tags
 1. builtin git gui client: gitk
 
 
