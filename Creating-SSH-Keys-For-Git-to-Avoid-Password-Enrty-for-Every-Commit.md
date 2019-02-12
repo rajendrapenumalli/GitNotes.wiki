@@ -46,4 +46,5 @@
 ### raj@:~/.ssh$ vi publicgxyzkey.pub
 
 Copy Paste this in 
-	Git Hb Account settings 
+	Github Account settings >> Personal settings >> SSH and GPG keys
+        
