@@ -7,6 +7,12 @@
 1. Git diff
    * between working directory  and staging(or indxed fiels)
    * between staging and local repo
+1. Git blame
+1. git pull
+1. git fetch
+1. git clone
+1. git rebase
+1. git squash commit
 1. builtin git gui client: gitk
 
 
