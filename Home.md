@@ -9,6 +9,6 @@
 
 ### References:
 1. https://git-scm.com/
-2. ttps://www.maxoberberger.net/media/cheatsheet/git-cheatsheet-visual.pdf
+2. https://www.maxoberberger.net/media/cheatsheet/git-cheatsheet-visual.pdf
 3. 
 
