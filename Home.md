@@ -4,6 +4,9 @@
 1. Repository Trasportation Protocols:
    * https
    *  ssh
+1. Git diff
+   * between working directory  and staging(or indxed fiels)
+   * between staging and local repo
 1. builtin git gui client: gitk
 
 
