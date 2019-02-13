@@ -20,6 +20,11 @@
 1. git tags
 1. builtin git gui client: gitk
 
+### Some Important Differances
+1. pull vs fetch
+1. pull vs clone
+
+
 
 ### References:
 1. https://git-scm.com/downloads
