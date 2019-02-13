@@ -26,4 +26,5 @@
 2. https://git-scm.com/
 3. https://www.maxoberberger.net/media/cheatsheet/git-cheatsheet-visual.pdf
 4. https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf
+5. https://worknme.wordpress.com/2017/04/03/git-notes-4-commands-list/
 
