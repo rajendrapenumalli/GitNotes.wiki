@@ -1,4 +1,5 @@
 1. Git Basics
+![git_upstream_original_repo.png](https://github.com/rajendrapenumalli/GitNotes/blob/master/git_upstream_original_repo.png)
 1. Git Commands
 1. Git Scenarios
 1. Repository Trasportation Protocols:
