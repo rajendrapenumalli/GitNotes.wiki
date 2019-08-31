@@ -24,6 +24,9 @@
 ### Some Important Differances
 1. pull vs fetch
 1. pull vs clone
+1. fetch vs clone
+1. pull vs fork
+
 
 
 
