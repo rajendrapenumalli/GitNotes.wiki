@@ -49,4 +49,6 @@ Copy Paste this in
 	Github Account settings >> Personal settings >> SSH and GPG keys
         ![Addnewsshkey.png](https://github.com/rajendrapenumalli/GitNotes/blob/master/Addnewsshkey.png)
 
+### References:
+1 Configuring multiple git account ssh keys :https://gist.github.com/jexchan/2351996
 
