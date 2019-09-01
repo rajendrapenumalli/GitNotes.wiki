@@ -37,3 +37,4 @@
 4. https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf
 5. https://worknme.wordpress.com/2017/04/03/git-notes-4-commands-list/
 6. http://swcarpentry.github.io/git-novice/
+7. https://www.bogotobogo.com/DevOps/SCM/Git/Git_GitHub_quick_command_reference_wiki_cheat_sheet.php
